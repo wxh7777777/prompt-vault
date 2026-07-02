@@ -1,5 +1,7 @@
 ﻿# Prompt Vault for AI
 
+[中文说明](README.zh-CN.md)
+
 Prompt Vault for AI is a lightweight Microsoft Edge extension for saving reusable prompts and AI-ready reference files. It opens in the browser side panel, so your prompt library stays beside ChatGPT, Claude, Gemini, Copilot, or any other AI web app you use.
 
 The extension is built with Manifest V3 and stores data locally in the browser. No server, account, or external API is required.
@@ -90,3 +92,4 @@ node --check service_worker.js
 ## Contributing
 
 Issues and pull requests are welcome. Small, focused improvements are easiest to review: bug fixes, accessibility improvements, browser compatibility fixes, or simple workflow improvements.
+
