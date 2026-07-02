@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Vault for AI",
+  "description": "在 Edge 侧边栏保存常用 prompts 和 AI 文件素材。",
+  "version": "0.1.0",
+  "minimum_chrome_version": "114",
+  "action": {
+    "default_title": "打开 Prompt Vault"
+  },
+  "background": {
+    "service_worker": "service_worker.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "unlimitedStorage",
+    "clipboardWrite"
+  ]
+}
